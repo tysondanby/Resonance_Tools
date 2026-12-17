@@ -1,15 +1,7 @@
-function ffrectangularplate(idx,plate::RectangularPlate)
-    #TODO: Check BCs and use the appropriate form
-    D = platestiffnessfactor(plate.material.E,plate.h,plate.material.nu)
-    return ffsimplysupportedrectangularplate(idx,[plate.a,plate.b],D,plate.material.rho,plate.h)
-end
-
+# Lowest natural frequencies [Hz] of a rectangular plate simply supported on all four edges.
+# The plate's BCs field is not used: other edge conditions need a finite-element model (CLT-tools).
 function firstffrectangularplate(quantity,plate::RectangularPlate)
-    ffs = zeros(quantity,quantity)
-    for i = 1:1:quantity
-        for j = 1:1:quantity
-            ffs[i,j] = ffrectangularplate([i,j],plate::RectangularPlate)
-        end
-    end
-    return sort(vec(ffs))[1:quantity]
+    m = plate.material
+    return plate_frequencies(quantity; a = plate.a, b = plate.b, D = plate_bending_stiffness(m.E, plate.h, m.nu),
+                             mass_per_area = m.rho*plate.h)
 end
