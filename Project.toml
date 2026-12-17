@@ -1,0 +1,5 @@
+[deps]
+LMStructures = "0f36e65f-ce8d-488f-8baf-f937d49b0169"
+
+[compat]
+LMStructures = "0.1"

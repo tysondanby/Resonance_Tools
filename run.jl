@@ -1,5 +1,5 @@
+using LMStructures: plate_bending_stiffness, plate_frequencies
 include("structs.jl")
-include("equations.jl")
 include("fundamentalfrequency.jl")
 
 l = 0.5
