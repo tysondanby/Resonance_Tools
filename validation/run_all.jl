@@ -1,8 +1,6 @@
 # julia --project=. -e 'using Pkg; Pkg.add("Plots")' once, then: julia --project=. validation/run_all.jl
 using Plots
-using LMStructures: plate_bending_stiffness, plate_frequencies
-include("../structs.jl")
-include("../fundamentalfrequency.jl")
+include("../run.jl")
 E, nu, rho, h, a, b = 70e9, 0.33, 2700.0, 0.002, 0.4, 0.25
 D = E * h^3 / (12 * (1 - nu^2))
 exact = sort!(vec([pi / 2 * sqrt(D / (rho * h)) * ((m / a)^2 + (n / b)^2) for m in 1:12, n in 1:12]))[1:10]

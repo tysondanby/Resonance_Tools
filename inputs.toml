@@ -1,0 +1,21 @@
+# Plates simply supported on all edges. Run: julia --project run.jl [inputs.toml]
+modes = 10
+
+[material]
+name = "Polymer ABS general purpose"   # an LMStructures material name
+# or give all three of your own:
+# E = "2.34 GPa"
+# nu = 0.40
+# density = "1065 kg/m^3"
+
+[[plate]]
+name = "top plate section"
+a = "0.7 m"
+b = "0.3 m"
+thickness = "5.5 mm"
+
+[[plate]]
+name = "bottom plate section"
+a = "0.4 m"
+b = "0.3 m"
+thickness = "5.5 mm"
