@@ -1,7 +1,7 @@
 # Validation report: Resonance_Tools
 
 Tiers: 1 self-consistency, 2 empirical rules and formulas, 3 public test cases, 4 internal test cases (none yet).
-Results below were run on code commit `7a9aa5a` on 2026-12-23.
+Results below were run on 2026-12-25 on the `review-fixes` branch (LMStructures 0.3.0).
 
 ## Summary
 
@@ -14,7 +14,7 @@ Only the simply supported case is computed; the edge conditions stored with the 
 ## How to run
 
     julia --project=. test/runtests.jl          # tier 1, seconds
-    julia --project=. validation/run_all.jl   # needs Plots in the environment
+    julia --project=. validation/run_all.jl   # needs Plots on the load path
 
 ## Simply supported plate (tier 2)
 

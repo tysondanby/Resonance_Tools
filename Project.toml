@@ -1,5 +1,9 @@
 [deps]
+LMBase = "c766c5e4-b47a-4688-8314-33db8b847bdc"
 LMStructures = "0f36e65f-ce8d-488f-8baf-f937d49b0169"
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+Unitful = "1986cc42-f94f-5a68-af5c-568840ba703d"
 
 [compat]
-LMStructures = "0.1"
+LMBase = "0.1.2"
+LMStructures = "0.3"
